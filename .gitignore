@@ -1,0 +1,34 @@
+# ---- Node / Next.js ----
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Java / Gradle ----
+.gradle/
+build/
+bin/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ---- 環境変数（.example は追跡する） ----
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ---- Firebase の秘密鍵（絶対にコミットしない） ----
+**/serviceAccountKey.json
+**/*-firebase-adminsdk-*.json
+.firebase/
+
+# ---- OS / エディタ ----
+.DS_Store
+Thumbs.db
+*.iws
+*.iml
+*.ipr
+.vscode/

@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: travelcraft-backend
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+# Firebase Admin SDK の資格情報。
+# 未設定なら Firebase 初期化をスキップして起動する（起動時に WARN が出る）。
+firebase:
+  # サービスアカウント鍵の JSON へのパス。環境変数 FIREBASE_SERVICE_ACCOUNT_PATH で上書き可。
+  service-account-path: ${FIREBASE_SERVICE_ACCOUNT_PATH:}
+  # 省略時は鍵ファイル内の project_id が使われる。
+  project-id: ${FIREBASE_PROJECT_ID:}
+
+app:
+  cors:
+    # Next.js 開発サーバー。カンマ区切りで複数指定できる。
+    allowed-origins: ${APP_CORS_ALLOWED_ORIGINS:http://localhost:3000}
